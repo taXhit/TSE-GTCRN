@@ -1,0 +1,30 @@
+# Python virtual environments & bytecode
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Large datasets, audio dumps & scratch outputs
+prep/
+test_files/
+streaming_output/
+scratch/
+*.hdf5
+*.h5
+*.wav
+*.flac
+*.mp3
+
+# Training logs & checkpoints (keep only the pretrained GTCRN checkpoints used by eval/streaming)
+logs/*
+!logs/gtcrn_ch4_sp2.ckpt
+!logs/gtcrn_ch2_sp2.ckpt
+events.out.tfevents*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
