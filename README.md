@@ -70,3 +70,10 @@ python run.py
 ```
 
 Captured noisy and enhanced audio streams are written to `./streaming_output/`.
+
+## Acknowledgements
+
+This project builds on the following work:
+
+- **GTCRN** (`models/gtcrn.py`): X. Rong et al., "GTCRN: A Speech Enhancement Model Requiring Ultralow Computational Resources," *ICASSP 2024*. Original implementation: [Xiaobin-Rong/gtcrn](https://github.com/Xiaobin-Rong/gtcrn).
+- **JNF, FT-JNF and SSF baselines** (`models/models.py` and the related experiment modules): K. Tesch and T. Gerkmann, "Insights into Deep Non-linear Filters for Improved Multi-channel Speech Enhancement," *IEEE/ACM TASLP*, vol. 31, pp. 563–575, 2023, and "Multi-channel Speech Separation Using Spatially Selective Deep Non-linear Filters." Original implementation: [sp-uhh/deep-non-linear-filter](https://github.com/sp-uhh/deep-non-linear-filter).
